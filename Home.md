@@ -8,7 +8,7 @@ As a recast user,
 * I want to be able to list the model parameters and their values for a given request
 * I want to be able to view all analyses I have submitted
 * I want to be able to view all analyses submitted by other users
-* I want to be able to view a description associated with an analysis
+* I want to be able to view a description and published articles associated with an analysis
 * I want to be able to view a description of a given model
 * I want to be able to submit and receive notifications associated to a given request
 * I want to be able to easily re-submit a request
