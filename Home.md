@@ -1,0 +1,19 @@
+Welcome to the recast-database wiki!
+
+
+# User stories
+#### e.g. As a [end user role], I want [the desire] so that [the rationale]
+As a recast user,
+* I want to be able to list all requests associated to a given analysis
+* I want to be able to list all parameter points associated with a given requests
+* I want to be able to view all analyses I have submitted
+* I want to be able to view all analyses submitted by other users
+* I want to be able to view a description associated with an analysis
+* I want to be able to view a description of a given model
+* I want to be able to submit and receive notifications associated to a given request
+* I want to be able to easily re-submit a request
+* I want to be able to update my email and personal information 
+* I want to be able to receive notifications
+* I want to be able to get a result for a given request
+* I want to be able to get results in a reasonable amount of time
+* I want to be able to view the results with all related attributes
