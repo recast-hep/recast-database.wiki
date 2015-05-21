@@ -17,6 +17,8 @@ As a recast user,
 * I want to be able to get a result for a given request
 * I want to be able to get results in a reasonable amount of time
 * I want to be able to view the results with all related attributes
+* I want to be able to search for all analyses using the ATLAS detector
+* I want to be able to search for all analyses initiated by a specific researcher or group
 
 As a subscriber,
 * I want to be notified when new requests have been submitted or processed
