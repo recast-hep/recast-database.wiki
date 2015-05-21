@@ -18,7 +18,13 @@ As a recast user,
 * I want to be able to get results in a reasonable amount of time
 * I want to be able to view the results with all related attributes
 * I want to be able to search for all analyses using the ATLAS detector
-* I want to be able to search for all analyses initiated by a specific researcher or group
+* I want to be able to search for all recast requests involving the ATLAS detector
+* I want to be able to search for all analyses performed by a specific researcher or group
+* I want to be able to search for all recast requests initiated by a specific researcher or group
+* I want to be able to search for all analyses that do not use the ATLAS detector
+* I want to be able to search for all recast requests that do not specify using the ATLAS detector
+* I want to be able to search for all analyses that are/were performed at 7 TeV
+* I want to be able to search for all recast requests that specify 7 TeV
 
 As a subscriber,
 * I want to be notified when new requests have been submitted or processed
