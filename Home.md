@@ -25,6 +25,7 @@ As a recast user,
 * I want to be able to search for all recast requests that do not specify using the ATLAS detector
 * I want to be able to search for all analyses that are/were performed at 7 TeV
 * I want to be able to search for all recast requests that specify 7 TeV
+* I want to sign up for a new login to be able to make a new recast request
 
 As a subscriber,
 * I want to be notified when new requests have been submitted or processed
