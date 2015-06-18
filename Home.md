@@ -26,6 +26,11 @@ As a recast user,
 * I want to be able to search for all analyses that are/were performed at 7 TeV
 * I want to be able to search for all recast requests that specify 7 TeV
 * I want to sign up for a new login to be able to make a new recast request
+* I want to make a scan over some parameter points for some model and make point request for each point.
+* I want to extend the set of parameter points in a scan.
+* I want to iterate over the points in the scan.
+* I want to find all scan requests for a particular model
+* I want to know the status of each request
 
 As a subscriber,
 * I want to be notified when new requests have been submitted or processed
